@@ -1,3 +1,7 @@
-﻿name: meta-poc-200
-version: 0.1
-deps: []
+﻿required_when: # この条件を満たす環境では必須
+forbidden_when: # この環境では入れてはいけない
+requires: # 依存関係
+  - A >= 0.1
+conflicts: # 競合関係
+provides: # このパッケージはこの機能を提供
+replaces: # このパッケージを入れたら、このパッケージを置換
